@@ -1,0 +1,124 @@
+dataset,GSM,title,cell_line,medium,treatment,time,GEO_description
+GSE202229,GSM6106733,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 1",MOLM-13,hBMSC-CM,3nM AC220 (quizartinib),,CM_AC_1
+GSE202229,GSM6106734,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 2",MOLM-13,hBMSC-CM,3nM AC220 (quizartinib),,CM_AC_2
+GSE202229,GSM6106735,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 3",MOLM-13,hBMSC-CM,3nM AC220 (quizartinib),,CM_AC_3
+GSE202229,GSM6106736,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 1",MOLM-13,hBMSC-CM,Vehicle (DMSO),,CM_VEH_1
+GSE202229,GSM6106737,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 2",MOLM-13,hBMSC-CM,Vehicle (DMSO),,CM_VEH_2
+GSE202229,GSM6106738,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 3",MOLM-13,hBMSC-CM,Vehicle (DMSO),,CM_VEH_3
+GSE202229,GSM6106739,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 1",MOLM-13,RPMI,3nM AC220 (quizartinib),,RM_AC_1
+GSE202229,GSM6106740,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 2",MOLM-13,RPMI,3nM AC220 (quizartinib),,RM_AC_2
+GSE202229,GSM6106741,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 3",MOLM-13,RPMI,3nM AC220 (quizartinib),,RM_AC_3
+GSE202229,GSM6106742,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 1",MOLM-13,RPMI,Vehicle (DMSO),,RM_VEH_1
+GSE202229,GSM6106743,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 2",MOLM-13,RPMI,Vehicle (DMSO),,RM_VEH_2
+GSE202229,GSM6106744,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 3",MOLM-13,RPMI,Vehicle (DMSO),,RM_VEH_3
+GSE306484,GSM9201962,Control pre-treatment,MOLM-13,,,,Library name: Control pre-treatment | 10x Genomics
+GSE306484,GSM9201963,Control post-treatment,MOLM-13,,,,Library name: Control post-treatment | 10x Genomics
+GSE306484,GSM9201964,Quizartinib pre-treatment,MOLM-13,,,,Library name: Quizartinib pre-treatment | 10x Genomics
+GSE306484,GSM9201965,Quizartinib post-treatment,MOLM-13,,,,Library name: Quizartinib post-treatment | 10x Genomics
+GSE306484,GSM9201966,Midostaurin pre-treatment,MOLM-13,,,,Library name: Midostaurin pre-treatment | 10x Genomics
+GSE306484,GSM9201967,Midostaurin post-treatment,MOLM-13,,,,Library name: Midostaurin post-treatment | 10x Genomics
+GSE293056,GSM8874564,doxee17_d10_Rep1,H1 hESC,,UT,day10,Library name: doxee17_d10_Rep1
+GSE293056,GSM8874565,doxee17_d10_Rep2,H1 hESC,,UT,day10,Library name: doxee17_d10_Rep2
+GSE293056,GSM8874566,doxee17_d12ut_Rep1,H1 hESC,,UT,day12,Library name: doxee17_d12ut_Rep1
+GSE293056,GSM8874567,doxee17_d12ut_Rep2,H1 hESC,,UT,day12,Library name: doxee17_d12ut_Rep2
+GSE293056,GSM8874568,doxee17_d14ut_Rep1,H1 hESC,,UT,day14,Library name: doxee17_d14ut_Rep1
+GSE293056,GSM8874569,doxee17_d14ut_Rep2,H1 hESC,,UT,day14,Library name: doxee17_d14ut_Rep2
+GSE293056,GSM8874570,doxee17_d16ut_Rep1,H1 hESC,,UT,day16,Library name: doxee17_d16ut_Rep1
+GSE293056,GSM8874571,doxee17_d16ut_Rep2,H1 hESC,,UT,day16,Library name: doxee17_d16ut_Rep2
+GSE293056,GSM8874572,doxee17_d18ut_Rep1,H1 hESC,,UT,day18,Library name: doxee17_d18ut_Rep1
+GSE293056,GSM8874573,doxee17_d18ut_Rep2,H1 hESC,,UT,day18,Library name: doxee17_d18ut_Rep2
+GSE293056,GSM8874574,doxee17_d20ut_Rep1,H1 hESC,,UT,day20,Library name: doxee17_d20ut_Rep1
+GSE293056,GSM8874575,doxee17_d20ut_Rep2,H1 hESC,,UT,day20,Library name: doxee17_d20ut_Rep2
+GSE293056,GSM8874576,doxee17_d12dox_Rep1,H1 hESC,,DOX,day12,Library name: doxee17_d12dox_Rep1
+GSE293056,GSM8874577,doxee17_d12dox_Rep2,H1 hESC,,DOX,day12,Library name: doxee17_d12dox_Rep2
+GSE293056,GSM8874578,doxee17_d14dox_Rep1,H1 hESC,,DOX,day14,Library name: doxee17_d14dox_Rep1
+GSE293056,GSM8874579,doxee17_d14dox_Rep2,H1 hESC,,DOX,day14,Library name: doxee17_d14dox_Rep2
+GSE293056,GSM8874580,doxee17_d16dox_Rep1,H1 hESC,,DOX,day16,Library name: doxee17_d16dox_Rep1
+GSE293056,GSM8874581,doxee17_d16dox_Rep2,H1 hESC,,DOX,day16,Library name: doxee17_d16dox_Rep2
+GSE293056,GSM8874582,doxee17_d18dox_Rep1,H1 hESC,,DOX,day18,Library name: doxee17_d18dox_Rep1
+GSE293056,GSM8874583,doxee17_d18dox_Rep2,H1 hESC,,DOX,day18,Library name: doxee17_d18dox_Rep2
+GSE293056,GSM8874584,doxee17_d20dox_Rep1,H1 hESC,,DOX,day20,Library name: doxee17_d20dox_Rep1
+GSE293056,GSM8874585,doxee17_d20dox_Rep2,H1 hESC,,DOX,day20,Library name: doxee17_d20dox_Rep2
+GSE116256,GSM3587923,AML1012-D0,,,,,Single cell RNA-seq data for AML1012-D0
+GSE116256,GSM3587924,AML1012-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML1012-D0
+GSE116256,GSM3587925,AML210A-D0,,,,,Single cell RNA-seq data for AML210A-D0
+GSE116256,GSM3587926,AML210A-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML210A-D0
+GSE116256,GSM3587927,AML314-D0,,,,,Single cell RNA-seq data for AML314-D0
+GSE116256,GSM3587928,AML314-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML314-D0
+GSE116256,GSM3587929,AML314-D31,,,,,Single cell RNA-seq data for AML314-D31
+GSE116256,GSM3587930,AML314-D31-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML314-D31
+GSE116256,GSM3587931,AML328-D0,,,,,Single cell RNA-seq data for AML328-D0
+GSE116256,GSM3587932,AML328-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML328-D0
+GSE116256,GSM3587933,AML328-D113,,,,,Single cell RNA-seq data for AML328-D113
+GSE116256,GSM3587934,AML328-D113-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML328-D113
+GSE116256,GSM3587935,AML328-D171,,,,,Single cell RNA-seq data for AML328-D171
+GSE116256,GSM3587936,AML328-D171-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML328-D171
+GSE116256,GSM3587937,AML328-D29,,,,,Single cell RNA-seq data for AML328-D29
+GSE116256,GSM3587938,AML328-D29-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML328-D29
+GSE116256,GSM3587939,AML328-nanopore,,,,,Single cell nanopore data for AML328
+GSE116256,GSM3587940,AML329-D0,,,,,Single cell RNA-seq data for AML329-D0
+GSE116256,GSM3587941,AML329-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML329-D0
+GSE116256,GSM3587942,AML329-D20,,,,,Single cell RNA-seq data for AML329-D20
+GSE116256,GSM3587943,AML329-D20-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML329-D20
+GSE116256,GSM3587944,AML329-D37,,,,,Single cell RNA-seq data for AML329-D37
+GSE116256,GSM3587945,AML329-D37-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML329-D37
+GSE116256,GSM3587946,AML371-D0,,,,,Single cell RNA-seq data for AML371-D0
+GSE116256,GSM3587947,AML371-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML371-D0
+GSE116256,GSM3587948,AML371-D34,,,,,Single cell RNA-seq data for AML371-D34
+GSE116256,GSM3587949,AML371-D34-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML371-D34
+GSE116256,GSM3587950,AML419A-D0,,,,,Single cell RNA-seq data for AML419A-D0
+GSE116256,GSM3587951,AML419A-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML419A-D0
+GSE116256,GSM3587952,AML419A-nanopore,,,,,Single cell nanopore data for AML419A
+GSE116256,GSM3587953,AML420B-D0,,,,,Single cell RNA-seq data for AML420B-D0
+GSE116256,GSM3587954,AML420B-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML420B-D0
+GSE116256,GSM3587955,AML420B-D14,,,,,Single cell RNA-seq data for AML420B-D14
+GSE116256,GSM3587956,AML420B-D14-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML420B-D14
+GSE116256,GSM3587957,AML420B-D35,,,,,Single cell RNA-seq data for AML420B-D35
+GSE116256,GSM3587958,AML420B-D35-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML420B-D35
+GSE116256,GSM3587959,AML475-D0,,,,,Single cell RNA-seq data for AML475-D0
+GSE116256,GSM3587960,AML475-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML475-D0
+GSE116256,GSM3587961,AML475-D29,,,,,Single cell RNA-seq data for AML475-D29
+GSE116256,GSM3587962,AML475-D29-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML475-D29
+GSE116256,GSM3587963,AML556-D0,,,,,Single cell RNA-seq data for AML556-D0
+GSE116256,GSM3587964,AML556-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML556-D0
+GSE116256,GSM3587965,AML556-D15,,,,,Single cell RNA-seq data for AML556-D15
+GSE116256,GSM3587966,AML556-D15-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML556-D15
+GSE116256,GSM3587967,AML556-D31,,,,,Single cell RNA-seq data for AML556-D31
+GSE116256,GSM3587968,AML556-D31-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML556-D31
+GSE116256,GSM3587969,AML707B-D0,,,,,Single cell RNA-seq data for AML707B-D0
+GSE116256,GSM3587970,AML707B-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML707B-D0
+GSE116256,GSM3587971,AML707B-D113,,,,,Single cell RNA-seq data for AML707B-D113
+GSE116256,GSM3587972,AML707B-D113-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML707B-D113
+GSE116256,GSM3587973,AML707B-D18,,,,,Single cell RNA-seq data for AML707B-D18
+GSE116256,GSM3587974,AML707B-D18-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML707B-D18
+GSE116256,GSM3587975,AML707B-D41,,,,,Single cell RNA-seq data for AML707B-D41
+GSE116256,GSM3587976,AML707B-D41-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML707B-D41
+GSE116256,GSM3587977,AML707B-D97,,,,,Single cell RNA-seq data for AML707B-D97
+GSE116256,GSM3587978,AML707B-D97-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML707B-D97
+GSE116256,GSM3587979,AML707B-nanopore,,,,,Single cell nanopore data for AML707B
+GSE116256,GSM3587980,AML722B-D0,,,,,Single cell RNA-seq data for AML722B-D0
+GSE116256,GSM3587981,AML722B-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML722B-D0
+GSE116256,GSM3587982,AML722B-D49,,,,,Single cell RNA-seq data for AML722B-D49
+GSE116256,GSM3587983,AML722B-D49-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML722B-D49
+GSE116256,GSM3587984,AML870-D0,,,,,Single cell RNA-seq data for AML870-D0
+GSE116256,GSM3587985,AML870-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML870-D0
+GSE116256,GSM3587986,AML870-D14,,,,,Single cell RNA-seq data for AML870-D14
+GSE116256,GSM3587987,AML870-D14-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML870-D14
+GSE116256,GSM3587988,AML916-D0,,,,,Single cell RNA-seq data for AML916-D0
+GSE116256,GSM3587989,AML916-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML916-D0
+GSE116256,GSM3587990,AML921A-D0,,,,,Single cell RNA-seq data for AML921A-D0
+GSE116256,GSM3587991,AML921A-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML921A-D0
+GSE116256,GSM3587992,AML997-D0,,,,,Single cell RNA-seq data for AML997-D0
+GSE116256,GSM3587993,AML997-D0-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML997-D0
+GSE116256,GSM3587994,AML997-D35,,,,,Single cell RNA-seq data for AML997-D35
+GSE116256,GSM3587995,AML997-D35-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for AML997-D35
+GSE116256,GSM3587996,BM1,,,,,Single cell RNA-seq data for BM1 | Single cell annotations for BM1
+GSE116256,GSM3587997,BM2,,,,,Single cell RNA-seq data for BM2 | Single cell annotations for BM2
+GSE116256,GSM3587998,BM3,,,,,Single cell RNA-seq data for BM3
+GSE116256,GSM3587999,BM3-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for BM3
+GSE116256,GSM3588000,BM4,,,,,Single cell RNA-seq data for BM4
+GSE116256,GSM3588001,BM4-anno,,,,,single-cell genotyping by targeted PCR. | Single cell annotations for BM4
+GSE116256,GSM3588002,BM5-34p,,,,,Single cell RNA-seq data for BM5-34p | Single cell annotations for BM5-34p
+GSE116256,GSM3588003,BM5-34p38n,,,,,Single cell RNA-seq data for BM5-34p38n | Single cell annotations for BM5-34p38n
+GSE116256,GSM3588004,MUTZ3,,,,,Single cell RNA-seq data for MUTZ3 | Single cell annotations for MUTZ3
+GSE116256,GSM3588005,OCI-AML3,,,,,Single cell RNA-seq data for OCI-AML3 | Single cell annotations for OCI-AML3

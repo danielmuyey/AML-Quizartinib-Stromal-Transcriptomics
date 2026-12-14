@@ -1,0 +1,4 @@
+Dataset,Biological material,Experimental conditions or endpoint,Analysis unit,Purpose
+GSE202229,MOLM-13 AML cells,"Quizartinib, 3 nM, or DMSO in RPMI or HS-5 CM for 15 h",12 RNA-seq samples,Factorial discovery
+Beat AML waves 1–4,Patient-derived AML specimens,Baseline expression and ex vivo viability-response AUC,"Specimen, clustered by patient",External pharmacogenomic evaluation
+GSE306484,MOLM-13 AML cells,Pretreatment expression and sister-lineage recovery after 72 h,Descriptive pseudobulk profiles,Survival-state evaluation

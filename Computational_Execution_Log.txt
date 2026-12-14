@@ -1,0 +1,174 @@
+R: R version 4.5.0 (2025-04-11) 
+2026-12-14 08:56:15 UTC START . python workflow/acquire.py 
+SHA-256 OK reconstruction/GSE202229_counts.txt.gz
+SHA-256 OK reconstruction/GSE202229.soft
+SHA-256 OK reconstruction/GSE107490_all_count.txt.gz
+SHA-256 OK reconstruction/GSE107490.soft
+SHA-256 OK phase3/geo.soft
+SHA-256 OK live_final/myc.soft
+SHA-256 OK live_final/aml.soft
+SHA-256 OK phase3/GSM9201962_proc_ReSisTrace_Control_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201962_proc_ReSisTrace_Control_pre_treatment_cell_info.tsv.gz
+SHA-256 OK phase3/GSM9201964_proc_ReSisTrace_Quizartinib_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201964_proc_ReSisTrace_Quizartinib_pre_treatment_cell_info.tsv.gz
+SHA-256 OK phase3/GSM9201966_proc_ReSisTrace_Midostaurin_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201966_proc_ReSisTrace_Midostaurin_pre_treatment_cell_info.tsv.gz
+SHA-256 OK live_final/myc.gz
+SHA-256 OK live_final/aml.tar
+SHA-256 OK phase3/beataml_probit_curve_fits_v4_dbgap.txt
+SHA-256 OK phase3/beataml_waves1to4_norm_exp_dbgap.txt
+SHA-256 OK phase3/beataml_wv1to4_clinical.xlsx
+SHA-256 OK phase3/beataml_waves1to4_sample_mapping.xlsx
+SHA-256 OK phase3/hgnc.tsv
+SHA-256 OK reconstruction/hallmark.gmt
+2026-12-14 08:56:35 UTC EXIT 0 elapsed_seconds 20.08 
+2026-12-14 08:56:35 UTC START . python workflow/check_samples.py 
+Recorded 123 GEO sample records; matrix and eligibility joins also checked by analysis scripts
+2026-12-14 08:56:38 UTC EXIT 0 elapsed_seconds 2.17 
+2026-12-14 08:56:38 UTC START reconstruction python manifest.py 
+
+2026-12-14 08:56:40 UTC EXIT 0 elapsed_seconds 1.89 
+2026-12-14 08:56:40 UTC START reconstruction /usr/lib/R/bin/Rscript analyze.R 
+Loading required package: limma
+[1] "GSE202229"         "RPMI_drug"         "15884"            
+[4] "11682"             "0.992744685098837"
+[1] "GSE202229"         "CM_drug"           "15884"            
+[4] "9363"              "0.978880030644055"
+[1] "GSE202229"         "Vehicle_medium"    "15884"            
+[4] "4233"              "0.937587745967479"
+[1] "GSE202229"         "Quiz_medium"       "15884"            
+[4] "9919"              "0.983104875588513"
+[1] "GSE202229"        "Interaction"      "15884"            "5877"            
+[5] "0.96315595897315"
+               
+                FALSE  TRUE
+  amplification   309   103
+  attenuation     947  2405
+  other         11835   214
+  reversal         14    57
+            logFC   logCPM         F       PValue          FDR voom_logFC
+ABCA1   -1.173199 4.496815  80.16271 5.290654e-09 9.549631e-08  -1.190994
+ALDH1B1  2.174213 5.757376 849.44410 7.837194e-20 1.244860e-16   2.172645
+        voom_CI_low voom_CI_high   LOO_min   LOO_max LOO_sign_agreement
+ABCA1     -1.479265   -0.9027242 -1.359749 -1.053582                 12
+ALDH1B1    1.999614    2.3456750  2.140323  2.192111                 12
+        RPMI_logFC   CM_logFC     pattern stable_signature
+ABCA1     2.196330  1.0231302 attenuation             TRUE
+ALDH1B1  -3.008096 -0.8338833 attenuation             TRUE
+[1] "GSE107490"         "AML"               "13578"            
+[4] "1"                 "0.871738670593611"
+[1] "GSE107490"         "RCMD"              "13578"            
+[4] "2"                 "0.916985750292823"
+[1] "GSE107490"        "RAEB"             "13578"            "1"               
+[5] "0.91884868246461"
+2026-12-14 08:57:53 UTC EXIT 0 elapsed_seconds 72.63 
+2026-12-14 08:57:53 UTC START . /usr/lib/R/bin/Rscript phase4/normalization.R 
+Loading required package: limma
+         method interaction  rank_rho attenuation amplification reversal
+1           TMM        5877 1.0000000        2405           103       57
+2           RLE        5935 0.9999998        2398           102       58
+3 upperquartile        6135 0.9999965        2391           109       51
+4          none        5885 0.9999896        2347           130       55
+2026-12-14 08:58:00 UTC EXIT 0 elapsed_seconds 6.11 
+2026-12-14 08:58:00 UTC START phase3 python evaluate.py 
+dxAtSpecimenAcquisition
+ACUTE MYELOID LEUKAEMIA (AML) AND RELATED PRECURSOR NEOPLASMS    905
+MYELODYSPLASTIC SYNDROMES                                         18
+ACUTE LEUKAEMIAS OF AMBIGUOUS LINEAGE                              8
+MYELODYSPLASTIC/MYELOPROLIFERATIVE NEOPLASMS                       7
+MYELOPROLIFERATIVE NEOPLASMS                                       3
+MATURE B-CELL NEOPLASMS                                            1
+Name: count, dtype: int64
+FLT3-ITD
+negative    720
+positive    219
+NaN           3
+Name: count, dtype: int64
+NPM1
+negative    698
+positive    240
+NaN           4
+Name: count, dtype: int64
+['FLT3-ITD']
+               drug  matched   n  patients  raw_beta    raw_p      beta        lo       hi        p  delta_R2  partial_R2       VIF      AUC_min    AUC_max  secondary_BH
+Quizartinib (AC220)      448 438       403  0.001220 0.981999  0.234852 -0.123883 0.593588 0.198835  0.002565    0.003338 21.503250 1.452200e+01 286.327943           NaN
+       Gilteritinib      270 263       245  0.034415 0.584622  0.308370 -0.233999 0.850739 0.263852  0.003615    0.004416 26.303256 8.085970e-09 286.327943      0.285993
+        Midostaurin      450 441       410  0.021397 0.667316  0.281297 -0.091653 0.654248 0.138928  0.003819    0.004724 20.721307 8.085970e-09 286.327943      0.285993
+         Crenolanib      433 426       394 -0.010733 0.839407  0.184829 -0.155283 0.524941 0.285993  0.001719    0.002455 19.876068 2.942368e-09 286.327943      0.285993
+         Cytarabine      321 315       291 -0.150268 0.007204 -0.112368 -0.591973 0.367237 0.645051  0.000517    0.000640 24.419926 8.085970e-09 286.327943           NaN
+2026-12-14 08:58:51 UTC EXIT 0 elapsed_seconds 50.54 
+2026-12-14 08:58:51 UTC START . python workflow/verify_resistrace.py 
+
+2026-12-14 08:59:48 UTC EXIT 0 elapsed_seconds 56.83 
+2026-12-14 08:59:49 UTC START . python workflow/beat_attrition.py 
+
+2026-12-14 08:59:52 UTC EXIT 0 elapsed_seconds 3.47 
+2026-12-14 08:59:53 UTC START . python phase4/audit.py 
+                           pathway  eligible  overlap  odds_ratio            p           BH
+           HALLMARK_MYC_TARGETS_V2        57       51   40.814333 2.000905e-32 1.000453e-30
+              HALLMARK_E2F_TARGETS       197       90    4.065785 3.128853e-20 7.822134e-19
+           HALLMARK_MYC_TARGETS_V1       195       79    3.276280 2.510200e-14 4.183667e-13
+         HALLMARK_MTORC1_SIGNALING       189       69    2.755120 2.869674e-10 3.587092e-09
+           HALLMARK_G2M_CHECKPOINT       190       66    2.546717 7.223201e-09 7.223201e-08
+      HALLMARK_IL2_STAT5_SIGNALING       145       54    2.833979 1.085284e-08 9.044035e-08
+  HALLMARK_TNFA_SIGNALING_VIA_NFKB       164       57    2.543780 7.333911e-08 5.238508e-07
+           HALLMARK_UV_RESPONSE_UP       126       46    2.740349 2.563131e-07 1.601957e-06
+  HALLMARK_ESTROGEN_RESPONSE_EARLY       123       45    2.748931 3.212554e-07 1.784752e-06
+HALLMARK_UNFOLDED_PROTEIN_RESPONSE       104       36    2.516202 1.958285e-05 9.791425e-05
+   HALLMARK_ESTROGEN_RESPONSE_LATE       118       39    2.346919 3.032443e-05 1.378383e-04
+               HALLMARK_MYOGENESIS       103       34    2.340086 9.808220e-05 4.086758e-04
+Score redundancy in all expression specimens: 707 0.9536736318150997 21.585978767183853
+APOPTOSIS                         -0.565620
+Monocytic                         -0.392760
+amplification                     -0.353430
+reversal                          -0.287067
+other                             -0.161761
+REACTIVE_OXYGEN_SPECIES_PATHWAY    0.070422
+OXIDATIVE_PHOSPHORYLATION          0.553905
+GLYCOLYSIS                         0.560904
+MTORC1_SIGNALING                   0.597677
+G2M_CHECKPOINT                     0.704751
+UNFOLDED_PROTEIN_RESPONSE          0.781833
+E2F_TARGETS                        0.795813
+MYC_TARGETS_V1                     0.884613
+MYC_TARGETS_V2                     0.917897
+attenuation                        0.997877
+Frozen                             1.000000
+all {'other': 12049, 'attenuation': 3352, 'amplification': 412, 'reversal': 71}
+interaction_FDR {'other': 3312, 'attenuation': 2405, 'amplification': 103, 'reversal': 57}
+frozen {'attenuation': 2405, 'other': 214, 'amplification': 103, 'reversal': 57}
+2026-12-14 08:59:57 UTC EXIT 0 elapsed_seconds 4.14 
+2026-12-14 08:59:57 UTC START . python phase5b/sensitivity.py 
+
+2026-12-14 09:00:16 UTC EXIT 0 elapsed_seconds 18.81 
+2026-12-14 09:00:16 UTC START . python live_final/cv.py 
+
+2026-12-14 09:00:46 UTC EXIT 0 elapsed_seconds 29.52 
+2026-12-14 09:00:46 UTC START . python live_final/biology.py 
+2344 12
+2026-12-14 09:01:32 UTC EXIT 0 elapsed_seconds 45.53 
+2026-12-14 09:01:32 UTC START . /usr/lib/R/bin/Rscript workflow/full_null_seeded.R 
+Loading required package: limma
+      frozen  attenuation     fraction 
+2779.0000000 2405.0000000    0.8654192 
+2026-12-14 09:03:38 UTC EXIT 0 elapsed_seconds 125.17 
+2026-12-14 09:03:38 UTC START . python workflow/verify_results.py 
+status
+match                                                               127
+manuscript arm swap; corrected                                        8
+unresolved: independent sample IDs and code not available             1
+different RNG protocol; historical draws not exactly recoverable      1
+different RNG protocol; compare descriptively                         1
+manual log check required                                             1
+2
+matches archived output                                                  32
+historical only; deterministic rerun in separate file                     1
+historical output intentionally reproduced; treatment rows transposed     1
+2026-12-14 09:03:50 UTC EXIT 0 elapsed_seconds 12.32 
+2026-12-14 09:03:51 UTC START . python workflow/figures.py 
+Matplotlib is building the font cache; this may take a moment.
+2026-12-14 09:04:32 UTC EXIT 0 elapsed_seconds 40.81 
+2026-12-14 09:04:32 UTC START . python workflow/tables.py 
+
+2026-12-14 09:04:37 UTC EXIT 0 elapsed_seconds 4.41 
+WORKFLOW FINISHED 

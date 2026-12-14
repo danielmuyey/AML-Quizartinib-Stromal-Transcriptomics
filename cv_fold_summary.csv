@@ -1,0 +1,101 @@
+drug,fold,model,specimens,patients,alpha
+Crenolanib,0,baseline,86,79,10.0
+Crenolanib,0,signed,86,79,10.0
+Crenolanib,0,weighted,86,79,10.0
+Crenolanib,0,rank,86,79,10.0
+Crenolanib,1,baseline,85,78,31.622776601683793
+Crenolanib,1,signed,85,78,31.622776601683793
+Crenolanib,1,weighted,85,78,31.622776601683793
+Crenolanib,1,rank,85,78,31.622776601683793
+Crenolanib,2,baseline,85,79,10.0
+Crenolanib,2,signed,85,79,10.0
+Crenolanib,2,weighted,85,79,10.0
+Crenolanib,2,rank,85,79,10.0
+Crenolanib,3,baseline,85,79,10.0
+Crenolanib,3,signed,85,79,10.0
+Crenolanib,3,weighted,85,79,10.0
+Crenolanib,3,rank,85,79,10.0
+Crenolanib,4,baseline,85,79,31.622776601683793
+Crenolanib,4,signed,85,79,31.622776601683793
+Crenolanib,4,weighted,85,79,31.622776601683793
+Crenolanib,4,rank,85,79,31.622776601683793
+Cytarabine,0,baseline,63,58,100.0
+Cytarabine,0,signed,63,58,100.0
+Cytarabine,0,weighted,63,58,100.0
+Cytarabine,0,rank,63,58,100.0
+Cytarabine,1,baseline,63,58,31.622776601683793
+Cytarabine,1,signed,63,58,31.622776601683793
+Cytarabine,1,weighted,63,58,31.622776601683793
+Cytarabine,1,rank,63,58,31.622776601683793
+Cytarabine,2,baseline,63,58,31.622776601683793
+Cytarabine,2,signed,63,58,31.622776601683793
+Cytarabine,2,weighted,63,58,31.622776601683793
+Cytarabine,2,rank,63,58,31.622776601683793
+Cytarabine,3,baseline,63,58,316.2277660168379
+Cytarabine,3,signed,63,58,316.2277660168379
+Cytarabine,3,weighted,63,58,316.2277660168379
+Cytarabine,3,rank,63,58,316.2277660168379
+Cytarabine,4,baseline,63,59,31.622776601683793
+Cytarabine,4,signed,63,59,31.622776601683793
+Cytarabine,4,weighted,63,59,31.622776601683793
+Cytarabine,4,rank,63,59,31.622776601683793
+Gilteritinib,0,baseline,53,49,31.622776601683793
+Gilteritinib,0,signed,53,49,31.622776601683793
+Gilteritinib,0,weighted,53,49,31.622776601683793
+Gilteritinib,0,rank,53,49,10.0
+Gilteritinib,1,baseline,53,49,31.622776601683793
+Gilteritinib,1,signed,53,49,31.622776601683793
+Gilteritinib,1,weighted,53,49,31.622776601683793
+Gilteritinib,1,rank,53,49,31.622776601683793
+Gilteritinib,2,baseline,53,49,31.622776601683793
+Gilteritinib,2,signed,53,49,31.622776601683793
+Gilteritinib,2,weighted,53,49,31.622776601683793
+Gilteritinib,2,rank,53,49,31.622776601683793
+Gilteritinib,3,baseline,52,49,100.0
+Gilteritinib,3,signed,52,49,100.0
+Gilteritinib,3,weighted,52,49,100.0
+Gilteritinib,3,rank,52,49,100.0
+Gilteritinib,4,baseline,52,49,100.0
+Gilteritinib,4,signed,52,49,100.0
+Gilteritinib,4,weighted,52,49,100.0
+Gilteritinib,4,rank,52,49,100.0
+Midostaurin,0,baseline,89,82,31.622776601683793
+Midostaurin,0,signed,89,82,31.622776601683793
+Midostaurin,0,weighted,89,82,31.622776601683793
+Midostaurin,0,rank,89,82,31.622776601683793
+Midostaurin,1,baseline,88,82,100.0
+Midostaurin,1,signed,88,82,31.622776601683793
+Midostaurin,1,weighted,88,82,31.622776601683793
+Midostaurin,1,rank,88,82,31.622776601683793
+Midostaurin,2,baseline,88,82,31.622776601683793
+Midostaurin,2,signed,88,82,31.622776601683793
+Midostaurin,2,weighted,88,82,31.622776601683793
+Midostaurin,2,rank,88,82,10.0
+Midostaurin,3,baseline,88,82,31.622776601683793
+Midostaurin,3,signed,88,82,31.622776601683793
+Midostaurin,3,weighted,88,82,31.622776601683793
+Midostaurin,3,rank,88,82,31.622776601683793
+Midostaurin,4,baseline,88,82,31.622776601683793
+Midostaurin,4,signed,88,82,10.0
+Midostaurin,4,weighted,88,82,10.0
+Midostaurin,4,rank,88,82,10.0
+Quizartinib (AC220),0,baseline,88,81,31.622776601683793
+Quizartinib (AC220),0,signed,88,81,31.622776601683793
+Quizartinib (AC220),0,weighted,88,81,31.622776601683793
+Quizartinib (AC220),0,rank,88,81,31.622776601683793
+Quizartinib (AC220),1,baseline,88,81,31.622776601683793
+Quizartinib (AC220),1,signed,88,81,31.622776601683793
+Quizartinib (AC220),1,weighted,88,81,31.622776601683793
+Quizartinib (AC220),1,rank,88,81,31.622776601683793
+Quizartinib (AC220),2,baseline,88,81,31.622776601683793
+Quizartinib (AC220),2,signed,88,81,31.622776601683793
+Quizartinib (AC220),2,weighted,88,81,31.622776601683793
+Quizartinib (AC220),2,rank,88,81,31.622776601683793
+Quizartinib (AC220),3,baseline,87,80,31.622776601683793
+Quizartinib (AC220),3,signed,87,80,31.622776601683793
+Quizartinib (AC220),3,weighted,87,80,31.622776601683793
+Quizartinib (AC220),3,rank,87,80,31.622776601683793
+Quizartinib (AC220),4,baseline,87,80,31.622776601683793
+Quizartinib (AC220),4,signed,87,80,31.622776601683793
+Quizartinib (AC220),4,weighted,87,80,31.622776601683793
+Quizartinib (AC220),4,rank,87,80,31.622776601683793

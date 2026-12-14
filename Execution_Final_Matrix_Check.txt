@@ -1,0 +1,10 @@
+status
+match                                                               128
+manuscript arm swap; corrected                                        8
+unresolved: independent sample IDs and code not available             1
+different RNG protocol; historical draws not exactly recoverable      1
+different RNG protocol; compare descriptively                         1
+2
+matches archived output                                                  32
+historical only; deterministic rerun in separate file                     1
+historical output intentionally reproduced; treatment rows transposed     1

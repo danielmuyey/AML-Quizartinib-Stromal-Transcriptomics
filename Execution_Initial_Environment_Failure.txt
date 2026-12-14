@@ -1,0 +1,30 @@
+R: R version 4.5.0 (2025-04-11) 
+2026-12-14 08:54:57 UTC START . python workflow/acquire.py 
+SHA-256 OK reconstruction/GSE202229_counts.txt.gz
+SHA-256 OK reconstruction/GSE202229.soft
+SHA-256 OK reconstruction/GSE107490_all_count.txt.gz
+SHA-256 OK reconstruction/GSE107490.soft
+SHA-256 OK phase3/geo.soft
+SHA-256 OK live_final/myc.soft
+SHA-256 OK live_final/aml.soft
+SHA-256 OK phase3/GSM9201962_proc_ReSisTrace_Control_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201962_proc_ReSisTrace_Control_pre_treatment_cell_info.tsv.gz
+SHA-256 OK phase3/GSM9201964_proc_ReSisTrace_Quizartinib_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201964_proc_ReSisTrace_Quizartinib_pre_treatment_cell_info.tsv.gz
+SHA-256 OK phase3/GSM9201966_proc_ReSisTrace_Midostaurin_pre_treatment_UMIcounts.tsv.gz
+SHA-256 OK phase3/GSM9201966_proc_ReSisTrace_Midostaurin_pre_treatment_cell_info.tsv.gz
+SHA-256 OK live_final/myc.gz
+SHA-256 OK live_final/aml.tar
+SHA-256 OK phase3/beataml_probit_curve_fits_v4_dbgap.txt
+SHA-256 OK phase3/beataml_waves1to4_norm_exp_dbgap.txt
+SHA-256 OK phase3/beataml_wv1to4_clinical.xlsx
+SHA-256 OK phase3/beataml_waves1to4_sample_mapping.xlsx
+SHA-256 OK phase3/hgnc.tsv
+SHA-256 OK reconstruction/hallmark.gmt
+2026-12-14 08:55:19 UTC EXIT 0 elapsed_seconds 22.06 
+2026-12-14 08:55:19 UTC START . python workflow/check_samples.py 
+Traceback (most recent call last):
+  File "/home/user/conv_91a97a0e-b989-4130-a4db-13cc176471d3/workflow/check_samples.py", line 3, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+2026-12-14 08:55:20 UTC EXIT 1 elapsed_seconds 0.98 

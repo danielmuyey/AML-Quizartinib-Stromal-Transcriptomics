@@ -1,0 +1,77 @@
+Audit environment (installed versions; same as master smoke-run environment)
+
+Linux 6.1.158+ x86_64
+Python 3.13.14
+Rscript (R) version 4.5.0 (2025-04-11)
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+[1] C
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.2  limma_3.62.2
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.0  grid_4.5.0      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+
+Pip lock:
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.1
+scikit-learn==1.6.1
+joblib==1.5.3
+threadpoolctl==3.6.0
+statsmodels==0.14.6
+patsy==1.0.2
+packaging==26.2
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2026.3
+six==1.17.0
+openpyxl==3.1.5
+et-xmlfile==2.0.0
+matplotlib==3.10.9
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.63.0
+kiwisolver==1.5.0
+Pillow==11.3.0
+pyparsing==3.3.2
+python-docx==1.1.2
+lxml==6.1.1
+typing_extensions==4.16.0
+reportlab==5.0.0
+PyMuPDF==1.28.0
+requests==2.33.0
+urllib3==2.7.0
+certifi==2026.7.22
+charset-normalizer==3.4.9
+idna==3.18
+
+Debian package lock:
+r-bioc-edger=4.4.2+dfsg-1
+r-bioc-limma=3.62.2+dfsg-1
+r-cran-locfit=1.5-9.12-1
+r-cran-rcpp=1.0.14-1
+r-bioc-biocgenerics=0.52.0-2
+r-cran-statmod=1.5.0-1
+
+Seeds and determinism:
+Matched scores: NumPy default_rng(20261213). Exploratory wild log-expression null: default_rng(42).
+Deterministic negative-binomial null: R set.seed(20261213 + draw index) inside each worker.
+Historical additive null: parent seed only, not an exact replay of forked worker streams.
+CV: deterministic GroupKFold under the pinned scikit-learn version; no random split seed.
+Single-thread BLAS/OpenMP set by master.

@@ -1,0 +1,6 @@
+Statistical contrast,Genes tested,Significant genes,Percentage
+Quizartinib versus vehicle in RPMI,"15,884","11,682",73.5%
+Quizartinib versus vehicle in CM,"15,884","9,363",58.9%
+CM versus RPMI under vehicle,"15,884","4,233",26.6%
+CM versus RPMI under quizartinib,"15,884","9,919",62.4%
+Medium × treatment interaction,"15,884","5,877",37.0%

@@ -1,0 +1,21 @@
+path,provenance,purpose
+reconstruction/manifest.py,original executed,GEO sample manifest and matrix acquisition
+reconstruction/analyze.R,original executed,edgeR CAMERA and omission fits (legacy GSE107490 included as side output)
+phase3/evaluate.py,original executed,Beat AML models and keyed ReSisTrace scores (historical difference display-label defect retained)
+phase3/fetch.sh,original executed,legacy acquisition recipe superseded by manifest-based acquisition
+phase4/audit.py,original executed,Hallmark overlap and redundancy
+phase4/normalization.R,original executed,normalization sensitivity
+phase5b/sensitivity.py,original executed,matched random and alternative scores
+phase5b/attenuation_null.py,original executed,exploratory log-expression additive null
+live_final/cv.py,original executed,patient-grouped nested CV
+live_final/biology.py,original executed,MYC and donor pseudobulk analyses
+live_final/full_null.R,original executed,historical forked-RNG bootstrap; not used in deterministic audit replay
+workflow/full_null_seeded.R,reconstructed,per-draw deterministic seed using original full selection algorithm
+workflow/acquire.py,reconstructed,source retrieval SHA-256 and safe extraction
+workflow/check_samples.py,reconstructed,sample-level GEO verification
+workflow/beat_attrition.py,reconstructed,Beat AML complete-case audit
+workflow/verify_resistrace.py,reconstructed,independent streaming calculation and corrected labels
+workflow/verify_results.py,reconstructed,manuscript and archived output comparisons
+workflow/figures.py,reconstructed,regenerate plots from outputs and correct Figure 6 groups
+workflow/tables.py,reconstructed,create five publication tables and correction draft
+run_all.R,reconstructed,sequential coordinator and auditable log

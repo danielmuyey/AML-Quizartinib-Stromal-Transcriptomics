@@ -1,0 +1,13 @@
+gsm,title,column,group,medium,treatment,dose,duration,replicate,material,platform,batch,source
+GSM6106733,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 1",CM_AC_1,CM_Quiz,CM,Quiz,3 nM,15 h,1,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106733
+GSM6106734,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 2",CM_AC_2,CM_Quiz,CM,Quiz,3 nM,15 h,2,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106734
+GSM6106735,"MOLM-13 cells, AC220 (quizartinib) + hBMSC-CM, replicate 3",CM_AC_3,CM_Quiz,CM,Quiz,3 nM,15 h,3,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106735
+GSM6106736,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 1",CM_VEH_1,CM_Vehicle,CM,Vehicle,not applicable,15 h,1,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106736
+GSM6106737,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 2",CM_VEH_2,CM_Vehicle,CM,Vehicle,not applicable,15 h,2,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106737
+GSM6106738,"MOLM-13 cells, Vehicle (DMSO) + hBMSC-CM, replicate 3",CM_VEH_3,CM_Vehicle,CM,Vehicle,not applicable,15 h,3,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106738
+GSM6106739,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 1",RM_AC_1,RPMI_Quiz,RPMI,Quiz,3 nM,15 h,1,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106739
+GSM6106740,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 2",RM_AC_2,RPMI_Quiz,RPMI,Quiz,3 nM,15 h,2,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106740
+GSM6106741,"MOLM-13 cells, AC220 (quizartinib) + RPMI, replicate 3",RM_AC_3,RPMI_Quiz,RPMI,Quiz,3 nM,15 h,3,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106741
+GSM6106742,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 1",RM_VEH_1,RPMI_Vehicle,RPMI,Vehicle,not applicable,15 h,1,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106742
+GSM6106743,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 2",RM_VEH_2,RPMI_Vehicle,RPMI,Vehicle,not applicable,15 h,2,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106743
+GSM6106744,"MOLM-13 cells, Vehicle (DMSO) + RPMI, replicate 3",RM_VEH_3,RPMI_Vehicle,RPMI,Vehicle,not applicable,15 h,3,MOLM-13,GPL24676,not documented,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6106744

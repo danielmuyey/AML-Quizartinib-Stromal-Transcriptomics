@@ -1,0 +1,6 @@
+Drug,Specimens/patients,Adjusted β,95% CI,P value,ΔR² (pp)
+Quizartinib,438/403,0.235,−0.124 to 0.594,0.199,0.26
+Gilteritinib,263/245,0.308,−0.234 to 0.851,0.264,0.36
+Midostaurin,441/410,0.281,−0.092 to 0.654,0.139,0.38
+Crenolanib,426/394,0.185,−0.155 to 0.525,0.286,0.17
+Cytarabine,315/291,−0.112,−0.592 to 0.367,0.645,0.05
